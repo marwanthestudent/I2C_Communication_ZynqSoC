@@ -1,0 +1,36 @@
+verilog xil_defaultlib -i "../../../../../../../../../tools/Xilinx/2025.1/data/rsb/busdef" --include "/tools/Xilinx/2025.1/Vivado/data/xilinx_vip/include" --include "../../../../ifrc.gen/sources_1/bd/system/ipshared/ec67/hdl" --include "../../../../ifrc.gen/sources_1/bd/system/ipshared/6cfa/hdl" --include "../../../../ifrc.gen/sources_1/bd/system/ipshared/f0b6/hdl/verilog" --include "../../../../ifrc.gen/sources_1/bd/system/ipshared/a8e4/hdl/verilog" \
+"../../../bd/system/ip/system_processing_system7_0_1/sim/system_processing_system7_0_1.v" \
+
+sv xil_defaultlib -i "../../../../../../../../../tools/Xilinx/2025.1/data/rsb/busdef" --include "/tools/Xilinx/2025.1/Vivado/data/xilinx_vip/include" --include "../../../../ifrc.gen/sources_1/bd/system/ipshared/ec67/hdl" --include "../../../../ifrc.gen/sources_1/bd/system/ipshared/6cfa/hdl" --include "../../../../ifrc.gen/sources_1/bd/system/ipshared/f0b6/hdl/verilog" --include "../../../../ifrc.gen/sources_1/bd/system/ipshared/a8e4/hdl/verilog" \
+"../../../bd/system/ipshared/58f6/src/FIFO.sv" \
+"../../../bd/system/ipshared/58f6/src/i2c_slave_lite_v1_0_AXI.sv" \
+"../../../bd/system/ipshared/58f6/6134/clock_200KhZ.sv" \
+"../../../bd/system/ipshared/58f6/src/edge_detect.sv" \
+"../../../bd/system/ipshared/58f6/src/i2c.sv" \
+"../../../bd/system/ip/system_i2c_0_2/sim/system_i2c_0_2.sv" \
+
+verilog xil_defaultlib -i "../../../../../../../../../tools/Xilinx/2025.1/data/rsb/busdef" --include "/tools/Xilinx/2025.1/Vivado/data/xilinx_vip/include" --include "../../../../ifrc.gen/sources_1/bd/system/ipshared/ec67/hdl" --include "../../../../ifrc.gen/sources_1/bd/system/ipshared/6cfa/hdl" --include "../../../../ifrc.gen/sources_1/bd/system/ipshared/f0b6/hdl/verilog" --include "../../../../ifrc.gen/sources_1/bd/system/ipshared/a8e4/hdl/verilog" \
+"../../../bd/system/ip/system_axi_smc_1/bd_0/sim/bd_8422.v" \
+"../../../bd/system/ip/system_axi_smc_1/bd_0/ip/ip_0/sim/bd_8422_one_0.v" \
+
+sv xil_defaultlib -i "../../../../../../../../../tools/Xilinx/2025.1/data/rsb/busdef" --include "/tools/Xilinx/2025.1/Vivado/data/xilinx_vip/include" --include "../../../../ifrc.gen/sources_1/bd/system/ipshared/ec67/hdl" --include "../../../../ifrc.gen/sources_1/bd/system/ipshared/6cfa/hdl" --include "../../../../ifrc.gen/sources_1/bd/system/ipshared/f0b6/hdl/verilog" --include "../../../../ifrc.gen/sources_1/bd/system/ipshared/a8e4/hdl/verilog" \
+"../../../bd/system/ip/system_axi_smc_1/bd_0/ip/ip_2/sim/bd_8422_s00mmu_0.sv" \
+"../../../bd/system/ip/system_axi_smc_1/bd_0/ip/ip_3/sim/bd_8422_s00tr_0.sv" \
+"../../../bd/system/ip/system_axi_smc_1/bd_0/ip/ip_4/sim/bd_8422_s00sic_0.sv" \
+"../../../bd/system/ip/system_axi_smc_1/bd_0/ip/ip_5/sim/bd_8422_s00a2s_0.sv" \
+"../../../bd/system/ip/system_axi_smc_1/bd_0/ip/ip_6/sim/bd_8422_sarn_0.sv" \
+"../../../bd/system/ip/system_axi_smc_1/bd_0/ip/ip_7/sim/bd_8422_srn_0.sv" \
+"../../../bd/system/ip/system_axi_smc_1/bd_0/ip/ip_8/sim/bd_8422_sawn_0.sv" \
+"../../../bd/system/ip/system_axi_smc_1/bd_0/ip/ip_9/sim/bd_8422_swn_0.sv" \
+"../../../bd/system/ip/system_axi_smc_1/bd_0/ip/ip_10/sim/bd_8422_sbn_0.sv" \
+"../../../bd/system/ip/system_axi_smc_1/bd_0/ip/ip_11/sim/bd_8422_m00s2a_0.sv" \
+"../../../bd/system/ip/system_axi_smc_1/bd_0/ip/ip_12/sim/bd_8422_m00e_0.sv" \
+"../../../bd/system/ip/system_axi_smc_1/sim/system_axi_smc_1.sv" \
+
+verilog xil_defaultlib -i "../../../../../../../../../tools/Xilinx/2025.1/data/rsb/busdef" --include "/tools/Xilinx/2025.1/Vivado/data/xilinx_vip/include" --include "../../../../ifrc.gen/sources_1/bd/system/ipshared/ec67/hdl" --include "../../../../ifrc.gen/sources_1/bd/system/ipshared/6cfa/hdl" --include "../../../../ifrc.gen/sources_1/bd/system/ipshared/f0b6/hdl/verilog" --include "../../../../ifrc.gen/sources_1/bd/system/ipshared/a8e4/hdl/verilog" \
+"../../../bd/system/sim/system.v" \
+
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

@@ -1,0 +1,336 @@
+
+*** Running vivado
+    with args -log system_i2c_0_2.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source system_i2c_0_2.tcl
+
+/tools/Xilinx/2025.1/Vivado/bin/setupEnv.sh: line 236: [: /home/marwan/Desktop/from: binary operator expected
+
+****** Vivado v2025.1 (64-bit)
+  **** SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+  **** IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+  **** SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+  **** Start of session at: Tue Dec  2 17:16:11 2025
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source system_i2c_0_2.tcl -notrace
+create_project: Time (s): cpu = 00:00:15 ; elapsed = 00:00:06 . Memory (MB): peak = 1497.559 ; gain = 73.059 ; free physical = 159 ; free virtual = 6796
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/marwan/Desktop/Vivado/ip_repo/i2c_1_0'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/tools/Xilinx/2025.1/Vivado/data/ip'.
+Command: synth_design -top system_i2c_0_2 -part xc7z007sclg400-1 -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z007s'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z007s'
+INFO: [Device 21-403] Loading part xc7z007sclg400-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 33672
+/tools/Xilinx/2025.1/Vivado/bin/setupEnv.sh: line 236: [: /home/marwan/Desktop/from: binary operator expected
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2106.801 ; gain = 439.828 ; free physical = 196 ; free virtual = 6133
+---------------------------------------------------------------------------------
+INFO: [Synth 8-11241] undeclared symbol 'axi_resetn', assumed default net type 'wire' [/home/marwan/Desktop/Vivado/ifrc/ifrc.gen/sources_1/bd/system/ipshared/58f6/src/i2c_slave_lite_v1_0_AXI.sv:77]
+INFO: [Synth 8-11241] undeclared symbol 'read_not_write', assumed default net type 'wire' [/home/marwan/Desktop/Vivado/ifrc/ifrc.gen/sources_1/bd/system/ipshared/58f6/src/i2c_slave_lite_v1_0_AXI.sv:145]
+INFO: [Synth 8-11241] undeclared symbol 'use_register', assumed default net type 'wire' [/home/marwan/Desktop/Vivado/ifrc/ifrc.gen/sources_1/bd/system/ipshared/58f6/src/i2c_slave_lite_v1_0_AXI.sv:147]
+INFO: [Synth 8-11241] undeclared symbol 'use_repeated_start', assumed default net type 'wire' [/home/marwan/Desktop/Vivado/ifrc/ifrc.gen/sources_1/bd/system/ipshared/58f6/src/i2c_slave_lite_v1_0_AXI.sv:148]
+INFO: [Synth 8-11241] undeclared symbol 'test_out', assumed default net type 'wire' [/home/marwan/Desktop/Vivado/ifrc/ifrc.gen/sources_1/bd/system/ipshared/58f6/src/i2c_slave_lite_v1_0_AXI.sv:150]
+INFO: [Synth 8-11241] undeclared symbol 'debug_out', assumed default net type 'wire' [/home/marwan/Desktop/Vivado/ifrc/ifrc.gen/sources_1/bd/system/ipshared/58f6/src/i2c_slave_lite_v1_0_AXI.sv:153]
+WARNING: [Synth 8-8895] 'axi_resetn' is already implicitly declared on line 77 [/home/marwan/Desktop/Vivado/ifrc/ifrc.gen/sources_1/bd/system/ipshared/58f6/src/i2c_slave_lite_v1_0_AXI.sv:168]
+INFO: [Synth 8-6157] synthesizing module 'system_i2c_0_2' [/home/marwan/Desktop/Vivado/ifrc/ifrc.gen/sources_1/bd/system/ip/system_i2c_0_2/synth/system_i2c_0_2.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'i2c' [/home/marwan/Desktop/Vivado/ifrc/ifrc.gen/sources_1/bd/system/ipshared/58f6/src/i2c.sv:4]
+INFO: [Synth 8-6157] synthesizing module 'i2c_slave_lite_v1_0_AXI' [/home/marwan/Desktop/Vivado/ifrc/ifrc.gen/sources_1/bd/system/ipshared/58f6/src/i2c_slave_lite_v1_0_AXI.sv:12]
+INFO: [Synth 8-6157] synthesizing module 'FIFO' [/home/marwan/Desktop/Vivado/ifrc/ifrc.gen/sources_1/bd/system/ipshared/58f6/src/FIFO.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'FIFO' (0#1) [/home/marwan/Desktop/Vivado/ifrc/ifrc.gen/sources_1/bd/system/ipshared/58f6/src/FIFO.sv:3]
+WARNING: [Synth 8-315] illegal expression in output port connection [/home/marwan/Desktop/Vivado/ifrc/ifrc.gen/sources_1/bd/system/ipshared/58f6/src/i2c_slave_lite_v1_0_AXI.sv:88]
+WARNING: [Synth 8-315] illegal expression in output port connection [/home/marwan/Desktop/Vivado/ifrc/ifrc.gen/sources_1/bd/system/ipshared/58f6/src/i2c_slave_lite_v1_0_AXI.sv:117]
+INFO: [Synth 8-6157] synthesizing module 'clock_200KhZ' [/home/marwan/Desktop/Vivado/ifrc/ifrc.gen/sources_1/bd/system/ipshared/58f6/6134/clock_200KhZ.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'clock_200KhZ' (0#1) [/home/marwan/Desktop/Vivado/ifrc/ifrc.gen/sources_1/bd/system/ipshared/58f6/6134/clock_200KhZ.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'edge_detect' [/home/marwan/Desktop/Vivado/ifrc/ifrc.gen/sources_1/bd/system/ipshared/58f6/src/edge_detect.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'edge_detect' (0#1) [/home/marwan/Desktop/Vivado/ifrc/ifrc.gen/sources_1/bd/system/ipshared/58f6/src/edge_detect.sv:3]
+WARNING: [Synth 8-6090] variable 'counter' is written by both blocking and non-blocking assignments, entire logic could be removed [/home/marwan/Desktop/Vivado/ifrc/ifrc.gen/sources_1/bd/system/ipshared/58f6/src/i2c_slave_lite_v1_0_AXI.sv:586]
+WARNING: [Synth 8-6090] variable 'counter' is written by both blocking and non-blocking assignments, entire logic could be removed [/home/marwan/Desktop/Vivado/ifrc/ifrc.gen/sources_1/bd/system/ipshared/58f6/src/i2c_slave_lite_v1_0_AXI.sv:611]
+WARNING: [Synth 8-6090] variable 'counter' is written by both blocking and non-blocking assignments, entire logic could be removed [/home/marwan/Desktop/Vivado/ifrc/ifrc.gen/sources_1/bd/system/ipshared/58f6/src/i2c_slave_lite_v1_0_AXI.sv:635]
+INFO: [Synth 8-6155] done synthesizing module 'i2c_slave_lite_v1_0_AXI' (0#1) [/home/marwan/Desktop/Vivado/ifrc/ifrc.gen/sources_1/bd/system/ipshared/58f6/src/i2c_slave_lite_v1_0_AXI.sv:12]
+INFO: [Synth 8-6155] done synthesizing module 'i2c' (0#1) [/home/marwan/Desktop/Vivado/ifrc/ifrc.gen/sources_1/bd/system/ipshared/58f6/src/i2c.sv:4]
+INFO: [Synth 8-6155] done synthesizing module 'system_i2c_0_2' (0#1) [/home/marwan/Desktop/Vivado/ifrc/ifrc.gen/sources_1/bd/system/ip/system_i2c_0_2/synth/system_i2c_0_2.sv:53]
+WARNING: [Synth 8-6014] Unused sequential element waddr_reg was removed.  [/home/marwan/Desktop/Vivado/ifrc/ifrc.gen/sources_1/bd/system/ipshared/58f6/src/i2c_slave_lite_v1_0_AXI.sv:219]
+WARNING: [Synth 8-7129] Port LED[8] in module i2c_slave_lite_v1_0_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port LED[7] in module i2c_slave_lite_v1_0_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port LED[6] in module i2c_slave_lite_v1_0_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port LED[5] in module i2c_slave_lite_v1_0_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port LED[4] in module i2c_slave_lite_v1_0_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port LED[3] in module i2c_slave_lite_v1_0_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port LED[2] in module i2c_slave_lite_v1_0_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port LED[1] in module i2c_slave_lite_v1_0_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port LED[0] in module i2c_slave_lite_v1_0_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_AWADDR[1] in module i2c_slave_lite_v1_0_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_AWADDR[0] in module i2c_slave_lite_v1_0_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_AWPROT[2] in module i2c_slave_lite_v1_0_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_AWPROT[1] in module i2c_slave_lite_v1_0_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_AWPROT[0] in module i2c_slave_lite_v1_0_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_WSTRB[3] in module i2c_slave_lite_v1_0_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_WSTRB[2] in module i2c_slave_lite_v1_0_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_WSTRB[1] in module i2c_slave_lite_v1_0_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_WSTRB[0] in module i2c_slave_lite_v1_0_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_ARPROT[2] in module i2c_slave_lite_v1_0_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_ARPROT[1] in module i2c_slave_lite_v1_0_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_ARPROT[0] in module i2c_slave_lite_v1_0_AXI is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 2195.738 ; gain = 528.766 ; free physical = 139 ; free virtual = 6039
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 2213.551 ; gain = 546.578 ; free physical = 163 ; free virtual = 6063
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 2213.551 ; gain = 546.578 ; free physical = 163 ; free virtual = 6063
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2213.551 ; gain = 0.000 ; free physical = 196 ; free virtual = 6097
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2336.289 ; gain = 0.000 ; free physical = 199 ; free virtual = 6115
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.04 . Memory (MB): peak = 2336.324 ; gain = 0.000 ; free physical = 198 ; free virtual = 6116
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:19 ; elapsed = 00:00:20 . Memory (MB): peak = 2336.324 ; gain = 669.352 ; free physical = 187 ; free virtual = 6126
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z007sclg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:19 ; elapsed = 00:00:20 . Memory (MB): peak = 2344.293 ; gain = 677.320 ; free physical = 187 ; free virtual = 6126
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:19 ; elapsed = 00:00:20 . Memory (MB): peak = 2344.293 ; gain = 677.320 ; free physical = 187 ; free virtual = 6126
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'i2c_slave_lite_v1_0_AXI'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                             0000 | 00000000000000000000000000000000
+                   START |                             0001 | 00000000000000000000000000000001
+                SEND_ADD |                             0010 | 00000000000000000000000000000010
+            RX_ACK_PHASE |                             0011 | 00000000000000000000000000000011
+               READ_DATA |                             0100 | 00000000000000000000000000000101
+            TX_ACK_PHASE |                             0101 | 00000000000000000000000000000100
+                  STOP_1 |                             0110 | 00000000000000000000000000001000
+              WRITE_DATA |                             0111 | 00000000000000000000000000000110
+                  STOP_2 |                             1000 | 00000000000000000000000000001001
+                 IDLE_SS |                             1001 | 00000000000000000000000000001010
+          WRITE_SPEC_REG |                             1010 | 00000000000000000000000000000111
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'i2c_slave_lite_v1_0_AXI'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 2344.293 ; gain = 677.320 ; free physical = 185 ; free virtual = 6125
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   32 Bit       Adders := 1     
+	   2 Input    9 Bit       Adders := 1     
+	   2 Input    6 Bit       Adders := 1     
+	   2 Input    5 Bit       Adders := 3     
+	   2 Input    4 Bit       Adders := 6     
++---Registers : 
+	               32 Bit    Registers := 2     
+	                9 Bit    Registers := 1     
+	                8 Bit    Registers := 36    
+	                7 Bit    Registers := 1     
+	                5 Bit    Registers := 1     
+	                4 Bit    Registers := 5     
+	                2 Bit    Registers := 2     
+	                1 Bit    Registers := 38    
++---Muxes : 
+	   7 Input   32 Bit        Muxes := 2     
+	   6 Input   32 Bit        Muxes := 1     
+	   2 Input    8 Bit        Muxes := 5     
+	  11 Input    8 Bit        Muxes := 1     
+	   2 Input    5 Bit        Muxes := 6     
+	  11 Input    5 Bit        Muxes := 2     
+	   2 Input    4 Bit        Muxes := 2     
+	  11 Input    4 Bit        Muxes := 1     
+	  21 Input    4 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 1     
+	   4 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 104   
+	   6 Input    1 Bit        Muxes := 9     
+	   4 Input    1 Bit        Muxes := 1     
+	   3 Input    1 Bit        Muxes := 2     
+	  11 Input    1 Bit        Muxes := 29    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 66 (col length:40)
+BRAMs: 100 (col length: RAMB18 40 RAMB36 20)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-7129] Port LED[8] in module system_i2c_0_2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port LED[7] in module system_i2c_0_2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port LED[6] in module system_i2c_0_2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port LED[5] in module system_i2c_0_2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port LED[4] in module system_i2c_0_2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port LED[3] in module system_i2c_0_2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port LED[2] in module system_i2c_0_2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port LED[1] in module system_i2c_0_2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port LED[0] in module system_i2c_0_2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port axi_awaddr[1] in module system_i2c_0_2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port axi_awaddr[0] in module system_i2c_0_2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port axi_awprot[2] in module system_i2c_0_2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port axi_awprot[1] in module system_i2c_0_2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port axi_awprot[0] in module system_i2c_0_2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port axi_wstrb[3] in module system_i2c_0_2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port axi_wstrb[2] in module system_i2c_0_2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port axi_wstrb[1] in module system_i2c_0_2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port axi_wstrb[0] in module system_i2c_0_2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port axi_arprot[2] in module system_i2c_0_2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port axi_arprot[1] in module system_i2c_0_2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port axi_arprot[0] in module system_i2c_0_2 is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:25 ; elapsed = 00:00:26 . Memory (MB): peak = 2344.293 ; gain = 677.320 ; free physical = 158 ; free virtual = 6101
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:33 ; elapsed = 00:00:34 . Memory (MB): peak = 2377.293 ; gain = 710.320 ; free physical = 172 ; free virtual = 6028
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:33 ; elapsed = 00:00:35 . Memory (MB): peak = 2377.293 ; gain = 710.320 ; free physical = 172 ; free virtual = 6028
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:34 ; elapsed = 00:00:35 . Memory (MB): peak = 2396.324 ; gain = 729.352 ; free physical = 148 ; free virtual = 6005
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:39 ; elapsed = 00:00:40 . Memory (MB): peak = 2562.137 ; gain = 895.164 ; free physical = 114 ; free virtual = 5866
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:39 ; elapsed = 00:00:40 . Memory (MB): peak = 2562.137 ; gain = 895.164 ; free physical = 114 ; free virtual = 5866
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:39 ; elapsed = 00:00:41 . Memory (MB): peak = 2562.137 ; gain = 895.164 ; free physical = 114 ; free virtual = 5866
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:39 ; elapsed = 00:00:41 . Memory (MB): peak = 2562.137 ; gain = 895.164 ; free physical = 114 ; free virtual = 5866
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:39 ; elapsed = 00:00:41 . Memory (MB): peak = 2562.137 ; gain = 895.164 ; free physical = 114 ; free virtual = 5866
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:39 ; elapsed = 00:00:41 . Memory (MB): peak = 2562.137 ; gain = 895.164 ; free physical = 114 ; free virtual = 5866
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+------+------+
+|      |Cell  |Count |
++------+------+------+
+|1     |LUT1  |     6|
+|2     |LUT2  |    23|
+|3     |LUT3  |    33|
+|4     |LUT4  |    36|
+|5     |LUT5  |    66|
+|6     |LUT6  |   183|
+|7     |MUXF7 |    29|
+|8     |MUXF8 |    14|
+|9     |FDRE  |   400|
+|10    |FDSE  |     5|
++------+------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:39 ; elapsed = 00:00:41 . Memory (MB): peak = 2562.137 ; gain = 895.164 ; free physical = 114 ; free virtual = 5866
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 22 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:37 ; elapsed = 00:00:38 . Memory (MB): peak = 2562.137 ; gain = 772.391 ; free physical = 114 ; free virtual = 5866
+Synthesis Optimization Complete : Time (s): cpu = 00:00:39 ; elapsed = 00:00:41 . Memory (MB): peak = 2562.145 ; gain = 895.164 ; free physical = 114 ; free virtual = 5866
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2562.145 ; gain = 0.000 ; free physical = 109 ; free virtual = 5866
+INFO: [Netlist 29-17] Analyzing 43 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2586.148 ; gain = 0.000 ; free physical = 332 ; free virtual = 6026
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 2c77a22a
+INFO: [Common 17-83] Releasing license: Synthesis
+38 Infos, 50 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:48 ; elapsed = 00:00:47 . Memory (MB): peak = 2586.184 ; gain = 1088.625 ; free physical = 331 ; free virtual = 6025
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1939.001; main = 1725.720; forked = 267.146
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3501.176; main = 2586.152; forked = 963.848
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2610.160 ; gain = 0.000 ; free physical = 331 ; free virtual = 6025
+INFO: [Common 17-1381] The checkpoint '/home/marwan/Desktop/Vivado/ifrc/ifrc.runs/system_i2c_0_2_synth_1/system_i2c_0_2.dcp' has been generated.
+INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP system_i2c_0_2, cache-ID = 0351525556df4c5e
+INFO: [Coretcl 2-1174] Renamed 7 cell refs.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2610.160 ; gain = 0.000 ; free physical = 321 ; free virtual = 6018
+INFO: [Common 17-1381] The checkpoint '/home/marwan/Desktop/Vivado/ifrc/ifrc.runs/system_i2c_0_2_synth_1/system_i2c_0_2.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file system_i2c_0_2_utilization_synth.rpt -pb system_i2c_0_2_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Tue Dec  2 17:17:10 2025...

@@ -1,0 +1,7 @@
+verilog xil_defaultlib -i "../../../../../../../../../tools/Xilinx/2025.1/data/rsb/busdef" --include "/tools/Xilinx/2025.1/Vivado/data/xilinx_vip/include" --include "../../../../ifrc.gen/sources_1/ip/ila_0_2/hdl/verilog" \
+"../../../../ifrc.gen/sources_1/ip/ila_0_2/sim/ila_0.v" \
+
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

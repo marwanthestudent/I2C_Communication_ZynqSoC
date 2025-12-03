@@ -1,0 +1,6 @@
+vhdl xil_defaultlib  \
+"../../../bd/system/ip/system_proc_sys_reset_0_1/sim/system_proc_sys_reset_0_1.vhd" \
+"../../../bd/system/ip/system_axi_smc_1/bd_0/ip/ip_1/sim/bd_8422_psr_aclk_0.vhd" \
+
+# Do not sort compile order
+nosort

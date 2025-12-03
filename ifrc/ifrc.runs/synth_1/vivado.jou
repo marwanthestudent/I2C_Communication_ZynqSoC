@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Tue Dec  2 17:17:50 2025
+# Process ID         : 34320
+# Current directory  : /home/marwan/Desktop/Vivado/ifrc/ifrc.runs/synth_1
+# Command line       : vivado -log top_i2c.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source top_i2c.tcl
+# Log file           : /home/marwan/Desktop/Vivado/ifrc/ifrc.runs/synth_1/top_i2c.vds
+# Journal file       : /home/marwan/Desktop/Vivado/ifrc/ifrc.runs/synth_1/vivado.jou
+# Running On         : marwanPC
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.3 LTS
+# Processor Detail   : AMD FX(tm)-4350 Quad-Core Processor
+# CPU Frequency      : 4500.319 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 4
+# Host memory        : 8201 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 12496 MB
+# Available Virtual  : 7755 MB
+#-----------------------------------------------------------
+source top_i2c.tcl -notrace
