@@ -6,6 +6,13 @@ This is a custom I2C communication protocol built and tested on an AMD Zynq XC70
   * Userspace C library for register level control.
 
 The peripheral serves as an $$I^2C$$ master driving external devices via SDA/SCL pins.
+<figure>
+<img width="1235" height="250" alt="image" src="https://github.com/user-attachments/assets/13568c01-fa13-43d1-9072-bfc015ccf153" />
+<figcaption>Sending device address (0b0101010) in read mode</figcaption>
+</figure>
+
+
+
 
 ## [i2c_slave_lite_v1_0_AXI.sv](ip_repo/i2c_1_0/src/i2c_slave_lite_v1_0_AXI.sv)
 This is the AXI4-Lite slave peripheral that has the $$I^2C$$ state machine and main logic. Timing is derived from AXI clock.
