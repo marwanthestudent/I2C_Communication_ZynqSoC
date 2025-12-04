@@ -28,8 +28,7 @@ Responsible for:
   * This file routes $$I^2C$$ output to physical pins.
 
 ## [i2c_driver.c](https://github.com/marwanthestudent/I2C_Communication_ZynqSoC/blob/5280405a7ed4bf4b24e072dc5ba9bdff634cf118/C%20stuff/i2c_Kernel/i2c_driver.c)
-This is the Linux kernel driver and provides a simple register level interface where you can write/read several bits/registers driectly.<br/><br/>
-Each attribute links to:<br/>
+This driver acts as a bridge between userspace file like operations and the low level register interface of the $$I^2C$$ hardware implemented in the FPGA.<br/><br/>
 **show()**: invoked on cat attribute.<br/>
 **store()**: invoked on echo value > attribute.<br/>
 Functions perform AXI register accesses on: 
