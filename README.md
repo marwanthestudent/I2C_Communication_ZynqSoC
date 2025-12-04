@@ -21,13 +21,20 @@ Responsible for:
   * This file routes $$I^2C$$ output to physical pins.
 
 ## [i2c_driver.c](https://github.com/marwanthestudent/I2C_Communication_ZynqSoC/blob/5280405a7ed4bf4b24e072dc5ba9bdff634cf118/C%20stuff/i2c_Kernel/i2c_driver.c)
-This is the Linux kernel driver and provides a simple register level interface where you can write/read several bits/registers driectly: 
+This is the Linux kernel driver and provides a simple register level interface where you can write/read several bits/registers driectly.<br/><br/>
+Each attribute links to:<br/>
+**show()**: invoked on cat attribute.<br/>
+**store()**: invoked on echo value > attribute.<br/>
+Functions perform AXI register accesses on: 
   * Device Address Reg.
   * Specific Address Reg.
   * Byte Count to read/write.
   * Mode (R/~W bit).
   * TX & RX FIFOs.
   * Repeated Start bit.
+  * Start (shows status reg on reads)
+
+
 
  ## [i2c_ip.c](https://github.com/marwanthestudent/I2C_Communication_ZynqSoC/blob/5280405a7ed4bf4b24e072dc5ba9bdff634cf118/C%20stuff/i2c/i2c_ip.c)
  This is the userspace C library. It abstracts register access with high level helpers, automatically sequences standard operations like:
